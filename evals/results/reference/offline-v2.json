@@ -1,0 +1,2886 @@
+{
+  "created_at": 1792511493.7901688,
+  "dataset": "northstar-retrieval-challenge-v2",
+  "dataset_sha256": "6600f21fbe7d55e3f4e4114cbaf7f60db29ad2914c85fda27a3dd3c16fe16501",
+  "corpus_sha256": "39e0134e7b497673e51c98d8bd7fd832b6087fcaa7f01d443cd000ac7a10042c",
+  "config_sha256": "301db47a24675af1d8847b9c161768c09abaf6ce2bf6209f625238bbec34bf95",
+  "git_commit": null,
+  "seed": 0,
+  "database_profile": "isolated-sqlite",
+  "python": "3.14.8",
+  "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "embedding": "hashing-v1-384",
+  "reranker": "overlap",
+  "reranker_model": "overlap-v1",
+  "threads": {
+    "OMP_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null
+  },
+  "packages": {
+    "sqlalchemy": "2.1.5",
+    "pydantic": "2.13.5",
+    "pypdfium2": "5.14.0",
+    "pillow": "12.3.0"
+  },
+  "provider": "extractive",
+  "note": "Forty authored synthetic cases (12 direct, 12 paraphrase, 8 multi-document, 8 unanswerable) with 27 documents. Not a general RAG quality benchmark. Recall and MRR exclude unanswerable cases; abstention accuracy uses only unanswerable cases. Confidence intervals: 2,000 question-level percentile bootstrap samples, 95%, seed 0; these describe only this fixture set. Reference-text match is not human answer correctness. Citation entailment metrics require manual labels and remain unmeasured.",
+  "runs": [
+    {
+      "mode": "lexical",
+      "questions": 40,
+      "recall_at_5": 0.75,
+      "recall_at_10": 0.75,
+      "mrr": 0.734375,
+      "reference_text_match": 0.5625,
+      "answerable_questions": 32,
+      "unanswerable_questions": 8,
+      "complete_evidence_at_5": 0.75,
+      "abstention_accuracy": 0.25,
+      "answerable_abstention_rate": 0.34375,
+      "confidence_intervals": {
+        "recall_at_5": [
+          0.59375,
+          0.90625
+        ],
+        "recall_at_10": [
+          0.59375,
+          0.90625
+        ],
+        "mrr": [
+          0.578125,
+          0.875
+        ],
+        "abstention_accuracy": [
+          0.0,
+          0.625
+        ]
+      },
+      "p50_ms": 2.1125,
+      "p95_ms": 3.380649999999997,
+      "citation_precision": null,
+      "citation_recall": null,
+      "unsupported_claim_rate": null,
+      "answer_correctness": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0,
+      "records": [
+        {
+          "question": "When does the field station open on weekdays?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 11.743
+        },
+        {
+          "question": "Where is the emergency assembly point?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 1.608
+        },
+        {
+          "question": "What does Cedar version 2.4 introduce?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 1.819
+        },
+        {
+          "question": "What is the maximum report attachment size?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.009
+        },
+        {
+          "question": "What is the West region allocation limit from March 1?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.606
+        },
+        {
+          "question": "When do temporary research accounts expire?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.475
+        },
+        {
+          "question": "When can staff badges unlock the north gate?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.846
+        },
+        {
+          "question": "How long are encrypted backups retained?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.002
+        },
+        {
+          "question": "What is the hotel reimbursement cap per night?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.25
+        },
+        {
+          "question": "At what battery level do field sensors stop transmitting?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.206
+        },
+        {
+          "question": "How long are raw camera recordings kept?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 1.536
+        },
+        {
+          "question": "What packing is required for fragile instruments?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 1.897
+        },
+        {
+          "question": "Where should a person visiting the site obtain a short-term entry pass?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.604
+        },
+        {
+          "question": "On which recurring day do teams rehearse recovering saved data?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 2.91
+        },
+        {
+          "question": "Whose permission is needed before buying a train fare?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 2.054
+        },
+        {
+          "question": "Where can I find spare power cells for the outdoor measuring devices?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 2.316
+        },
+        {
+          "question": "What documented exception lets surveillance footage stay longer?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 0.987
+        },
+        {
+          "question": "During which hours can incoming parcels be received on a working day?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 3.152
+        },
+        {
+          "question": "After how long without activity will a visitor lose Wi-Fi connectivity?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 2,
+          "reference_ranks": [
+            2
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 0.5,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.978
+        },
+        {
+          "question": "When during the week is potable water checked?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.945
+        },
+        {
+          "question": "What is the maximum occupancy of the room used to fabricate parts?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 2.327
+        },
+        {
+          "question": "Who needs to hear about a dangerous event, and how quickly?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.199
+        },
+        {
+          "question": "For how many years are the handwritten record books conserved?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.186
+        },
+        {
+          "question": "By what time should someone ask for a meat-free meal?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 0.864
+        },
+        {
+          "question": "What are the north gate access hours and the encrypted backup retention period?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1,
+            2
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.4
+        },
+        {
+          "question": "What is the hotel nightly reimbursement cap and where are replacement batteries stored?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            2,
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 1.974
+        },
+        {
+          "question": "How long are raw camera recordings and paper logbooks normally retained?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1,
+            2
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.171
+        },
+        {
+          "question": "When are deliveries accepted and when does the canteen serve lunch?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            4,
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.898
+        },
+        {
+          "question": "How often are staff wireless credentials renewed and how long may one person reserve the laser cutter?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1,
+            2
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.615
+        },
+        {
+          "question": "What nitrate reading requires resampling and what is the evacuation alarm?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1,
+            2
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.323
+        },
+        {
+          "question": "When is the restore drill performed and where may archived logbooks be consulted?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            2,
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 3.327
+        },
+        {
+          "question": "Where do visitors collect a badge and by when must vegetarian meals be requested?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            2,
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.81
+        },
+        {
+          "question": "What is the station director's private telephone number?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.456
+        },
+        {
+          "question": "How much does the station pay in annual property tax?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": true,
+          "expected_abstention": true,
+          "abstention_correct": 1.0,
+          "latency_ms": 1.308
+        },
+        {
+          "question": "What are the ingredient quantities in the canteen soup recipe?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.477
+        },
+        {
+          "question": "What brand of replacement batteries must be purchased?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 2.808
+        },
+        {
+          "question": "Which company manufactures the laser cutter?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.449
+        },
+        {
+          "question": "What is the exact password of the guest wireless network?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 1.738
+        },
+        {
+          "question": "How many hotel rooms were booked last year?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": true,
+          "expected_abstention": true,
+          "abstention_correct": 1.0,
+          "latency_ms": 2.631
+        },
+        {
+          "question": "What is the serial number of the camera in the cedar courtyard?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 2.786
+        }
+      ]
+    },
+    {
+      "mode": "vector",
+      "questions": 40,
+      "recall_at_5": 0.75,
+      "recall_at_10": 0.78125,
+      "mrr": 0.7322916666666667,
+      "reference_text_match": 0.5625,
+      "answerable_questions": 32,
+      "unanswerable_questions": 8,
+      "complete_evidence_at_5": 0.75,
+      "abstention_accuracy": 0.25,
+      "answerable_abstention_rate": 0.34375,
+      "confidence_intervals": {
+        "recall_at_5": [
+          0.59375,
+          0.90625
+        ],
+        "recall_at_10": [
+          0.625,
+          0.90625
+        ],
+        "mrr": [
+          0.579167,
+          0.878125
+        ],
+        "abstention_accuracy": [
+          0.0,
+          0.625
+        ]
+      },
+      "p50_ms": 5.1605,
+      "p95_ms": 8.6133,
+      "citation_precision": null,
+      "citation_recall": null,
+      "unsupported_claim_rate": null,
+      "answer_correctness": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0,
+      "records": [
+        {
+          "question": "When does the field station open on weekdays?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 6.258
+        },
+        {
+          "question": "Where is the emergency assembly point?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 6.35
+        },
+        {
+          "question": "What does Cedar version 2.4 introduce?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 5.277
+        },
+        {
+          "question": "What is the maximum report attachment size?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 5.649
+        },
+        {
+          "question": "What is the West region allocation limit from March 1?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 5.587
+        },
+        {
+          "question": "When do temporary research accounts expire?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 5.156
+        },
+        {
+          "question": "When can staff badges unlock the north gate?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.447
+        },
+        {
+          "question": "How long are encrypted backups retained?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 5.551
+        },
+        {
+          "question": "What is the hotel reimbursement cap per night?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 5.373
+        },
+        {
+          "question": "At what battery level do field sensors stop transmitting?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 5.165
+        },
+        {
+          "question": "How long are raw camera recordings kept?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 5.166
+        },
+        {
+          "question": "What packing is required for fragile instruments?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.678
+        },
+        {
+          "question": "Where should a person visiting the site obtain a short-term entry pass?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 5.73
+        },
+        {
+          "question": "On which recurring day do teams rehearse recovering saved data?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 5.924
+        },
+        {
+          "question": "Whose permission is needed before buying a train fare?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 3,
+          "reference_ranks": [
+            3
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 6.936
+        },
+        {
+          "question": "Where can I find spare power cells for the outdoor measuring devices?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 8.714
+        },
+        {
+          "question": "What documented exception lets surveillance footage stay longer?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 8.608
+        },
+        {
+          "question": "During which hours can incoming parcels be received on a working day?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 12.06
+        },
+        {
+          "question": "After how long without activity will a visitor lose Wi-Fi connectivity?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 8.457
+        },
+        {
+          "question": "When during the week is potable water checked?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 5.687
+        },
+        {
+          "question": "What is the maximum occupancy of the room used to fabricate parts?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 10,
+          "reference_ranks": [
+            10
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0.1,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 7.772
+        },
+        {
+          "question": "Who needs to hear about a dangerous event, and how quickly?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.91
+        },
+        {
+          "question": "For how many years are the handwritten record books conserved?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 5.829
+        },
+        {
+          "question": "By what time should someone ask for a meat-free meal?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.042
+        },
+        {
+          "question": "What are the north gate access hours and the encrypted backup retention period?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            2,
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.591
+        },
+        {
+          "question": "What is the hotel nightly reimbursement cap and where are replacement batteries stored?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            2,
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 3.921
+        },
+        {
+          "question": "How long are raw camera recordings and paper logbooks normally retained?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1,
+            2
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.447
+        },
+        {
+          "question": "When are deliveries accepted and when does the canteen serve lunch?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            2,
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.411
+        },
+        {
+          "question": "How often are staff wireless credentials renewed and how long may one person reserve the laser cutter?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1,
+            2
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 3.889
+        },
+        {
+          "question": "What nitrate reading requires resampling and what is the evacuation alarm?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1,
+            2
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 3.822
+        },
+        {
+          "question": "When is the restore drill performed and where may archived logbooks be consulted?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            2,
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.312
+        },
+        {
+          "question": "Where do visitors collect a badge and by when must vegetarian meals be requested?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            2,
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.655
+        },
+        {
+          "question": "What is the station director's private telephone number?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.121
+        },
+        {
+          "question": "How much does the station pay in annual property tax?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": true,
+          "expected_abstention": true,
+          "abstention_correct": 1.0,
+          "latency_ms": 3.924
+        },
+        {
+          "question": "What are the ingredient quantities in the canteen soup recipe?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 3.976
+        },
+        {
+          "question": "What brand of replacement batteries must be purchased?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.521
+        },
+        {
+          "question": "Which company manufactures the laser cutter?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 3.912
+        },
+        {
+          "question": "What is the exact password of the guest wireless network?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.34
+        },
+        {
+          "question": "How many hotel rooms were booked last year?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": true,
+          "expected_abstention": true,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.059
+        },
+        {
+          "question": "What is the serial number of the camera in the cedar courtyard?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 6.111
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "questions": 40,
+      "recall_at_5": 0.75,
+      "recall_at_10": 0.78125,
+      "mrr": 0.753125,
+      "reference_text_match": 0.5625,
+      "answerable_questions": 32,
+      "unanswerable_questions": 8,
+      "complete_evidence_at_5": 0.75,
+      "abstention_accuracy": 0.25,
+      "answerable_abstention_rate": 0.34375,
+      "confidence_intervals": {
+        "recall_at_5": [
+          0.59375,
+          0.90625
+        ],
+        "recall_at_10": [
+          0.625,
+          0.90625
+        ],
+        "mrr": [
+          0.596875,
+          0.90625
+        ],
+        "abstention_accuracy": [
+          0.0,
+          0.625
+        ]
+      },
+      "p50_ms": 4.6495,
+      "p95_ms": 5.803349999999999,
+      "citation_precision": null,
+      "citation_recall": null,
+      "unsupported_claim_rate": null,
+      "answer_correctness": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0,
+      "records": [
+        {
+          "question": "When does the field station open on weekdays?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 7.751
+        },
+        {
+          "question": "Where is the emergency assembly point?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.321
+        },
+        {
+          "question": "What does Cedar version 2.4 introduce?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.478
+        },
+        {
+          "question": "What is the maximum report attachment size?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.98
+        },
+        {
+          "question": "What is the West region allocation limit from March 1?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.664
+        },
+        {
+          "question": "When do temporary research accounts expire?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.894
+        },
+        {
+          "question": "When can staff badges unlock the north gate?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.816
+        },
+        {
+          "question": "How long are encrypted backups retained?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 5.297
+        },
+        {
+          "question": "What is the hotel reimbursement cap per night?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.635
+        },
+        {
+          "question": "At what battery level do field sensors stop transmitting?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.188
+        },
+        {
+          "question": "How long are raw camera recordings kept?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.261
+        },
+        {
+          "question": "What packing is required for fragile instruments?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.321
+        },
+        {
+          "question": "Where should a person visiting the site obtain a short-term entry pass?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.755
+        },
+        {
+          "question": "On which recurring day do teams rehearse recovering saved data?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.493
+        },
+        {
+          "question": "Whose permission is needed before buying a train fare?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 5.276
+        },
+        {
+          "question": "Where can I find spare power cells for the outdoor measuring devices?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.691
+        },
+        {
+          "question": "What documented exception lets surveillance footage stay longer?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 6.247
+        },
+        {
+          "question": "During which hours can incoming parcels be received on a working day?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 5.001
+        },
+        {
+          "question": "After how long without activity will a visitor lose Wi-Fi connectivity?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.44
+        },
+        {
+          "question": "When during the week is potable water checked?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.401
+        },
+        {
+          "question": "What is the maximum occupancy of the room used to fabricate parts?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 10,
+          "reference_ranks": [
+            10
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0.1,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.799
+        },
+        {
+          "question": "Who needs to hear about a dangerous event, and how quickly?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.164
+        },
+        {
+          "question": "For how many years are the handwritten record books conserved?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.587
+        },
+        {
+          "question": "By what time should someone ask for a meat-free meal?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.192
+        },
+        {
+          "question": "What are the north gate access hours and the encrypted backup retention period?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1,
+            2
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 5.265
+        },
+        {
+          "question": "What is the hotel nightly reimbursement cap and where are replacement batteries stored?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            2,
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 5.279
+        },
+        {
+          "question": "How long are raw camera recordings and paper logbooks normally retained?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1,
+            2
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.493
+        },
+        {
+          "question": "When are deliveries accepted and when does the canteen serve lunch?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            3,
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 5.234
+        },
+        {
+          "question": "How often are staff wireless credentials renewed and how long may one person reserve the laser cutter?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1,
+            2
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.974
+        },
+        {
+          "question": "What nitrate reading requires resampling and what is the evacuation alarm?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1,
+            2
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.48
+        },
+        {
+          "question": "When is the restore drill performed and where may archived logbooks be consulted?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            2,
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.45
+        },
+        {
+          "question": "Where do visitors collect a badge and by when must vegetarian meals be requested?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            2,
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 5.49
+        },
+        {
+          "question": "What is the station director's private telephone number?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.515
+        },
+        {
+          "question": "How much does the station pay in annual property tax?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": true,
+          "expected_abstention": true,
+          "abstention_correct": 1.0,
+          "latency_ms": 3.901
+        },
+        {
+          "question": "What are the ingredient quantities in the canteen soup recipe?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.538
+        },
+        {
+          "question": "What brand of replacement batteries must be purchased?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.768
+        },
+        {
+          "question": "Which company manufactures the laser cutter?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.167
+        },
+        {
+          "question": "What is the exact password of the guest wireless network?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 5.78
+        },
+        {
+          "question": "How many hotel rooms were booked last year?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": true,
+          "expected_abstention": true,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.138
+        },
+        {
+          "question": "What is the serial number of the camera in the cedar courtyard?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 5.174
+        }
+      ]
+    },
+    {
+      "mode": "hybrid_rerank",
+      "questions": 40,
+      "recall_at_5": 0.75,
+      "recall_at_10": 0.78125,
+      "mrr": 0.753125,
+      "reference_text_match": 0.5625,
+      "answerable_questions": 32,
+      "unanswerable_questions": 8,
+      "complete_evidence_at_5": 0.75,
+      "abstention_accuracy": 0.25,
+      "answerable_abstention_rate": 0.34375,
+      "confidence_intervals": {
+        "recall_at_5": [
+          0.59375,
+          0.90625
+        ],
+        "recall_at_10": [
+          0.625,
+          0.90625
+        ],
+        "mrr": [
+          0.596875,
+          0.90625
+        ],
+        "abstention_accuracy": [
+          0.0,
+          0.625
+        ]
+      },
+      "p50_ms": 4.668,
+      "p95_ms": 5.6420999999999975,
+      "citation_precision": null,
+      "citation_recall": null,
+      "unsupported_claim_rate": null,
+      "answer_correctness": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0,
+      "records": [
+        {
+          "question": "When does the field station open on weekdays?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 5.42
+        },
+        {
+          "question": "Where is the emergency assembly point?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.793
+        },
+        {
+          "question": "What does Cedar version 2.4 introduce?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.646
+        },
+        {
+          "question": "What is the maximum report attachment size?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.252
+        },
+        {
+          "question": "What is the West region allocation limit from March 1?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.86
+        },
+        {
+          "question": "When do temporary research accounts expire?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.932
+        },
+        {
+          "question": "When can staff badges unlock the north gate?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.297
+        },
+        {
+          "question": "How long are encrypted backups retained?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.568
+        },
+        {
+          "question": "What is the hotel reimbursement cap per night?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.288
+        },
+        {
+          "question": "At what battery level do field sensors stop transmitting?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.839
+        },
+        {
+          "question": "How long are raw camera recordings kept?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.55
+        },
+        {
+          "question": "What packing is required for fragile instruments?",
+          "kind": "direct",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 5.058
+        },
+        {
+          "question": "Where should a person visiting the site obtain a short-term entry pass?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.711
+        },
+        {
+          "question": "On which recurring day do teams rehearse recovering saved data?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 6.423
+        },
+        {
+          "question": "Whose permission is needed before buying a train fare?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 5.13
+        },
+        {
+          "question": "Where can I find spare power cells for the outdoor measuring devices?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.346
+        },
+        {
+          "question": "What documented exception lets surveillance footage stay longer?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.89
+        },
+        {
+          "question": "During which hours can incoming parcels be received on a working day?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 5.601
+        },
+        {
+          "question": "After how long without activity will a visitor lose Wi-Fi connectivity?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 7.353
+        },
+        {
+          "question": "When during the week is potable water checked?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.585
+        },
+        {
+          "question": "What is the maximum occupancy of the room used to fabricate parts?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 10,
+          "reference_ranks": [
+            10
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0.1,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.304
+        },
+        {
+          "question": "Who needs to hear about a dangerous event, and how quickly?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.597
+        },
+        {
+          "question": "For how many years are the handwritten record books conserved?",
+          "kind": "paraphrase",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.485
+        },
+        {
+          "question": "By what time should someone ask for a meat-free meal?",
+          "kind": "paraphrase",
+          "first_relevant_rank": null,
+          "reference_ranks": [
+            null
+          ],
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "complete_evidence_at_5": 0.0,
+          "reciprocal_rank": 0,
+          "reference_text_match": false,
+          "abstained": true,
+          "expected_abstention": false,
+          "abstention_correct": 0.0,
+          "latency_ms": 5.427
+        },
+        {
+          "question": "What are the north gate access hours and the encrypted backup retention period?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1,
+            2
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 5.266
+        },
+        {
+          "question": "What is the hotel nightly reimbursement cap and where are replacement batteries stored?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            2,
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.173
+        },
+        {
+          "question": "How long are raw camera recordings and paper logbooks normally retained?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1,
+            2
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.592
+        },
+        {
+          "question": "When are deliveries accepted and when does the canteen serve lunch?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            3,
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": false,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.594
+        },
+        {
+          "question": "How often are staff wireless credentials renewed and how long may one person reserve the laser cutter?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1,
+            2
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.235
+        },
+        {
+          "question": "What nitrate reading requires resampling and what is the evacuation alarm?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            1,
+            2
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.912
+        },
+        {
+          "question": "When is the restore drill performed and where may archived logbooks be consulted?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            2,
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.629
+        },
+        {
+          "question": "Where do visitors collect a badge and by when must vegetarian meals be requested?",
+          "kind": "multi_document",
+          "first_relevant_rank": 1,
+          "reference_ranks": [
+            2,
+            1
+          ],
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "complete_evidence_at_5": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "abstained": false,
+          "expected_abstention": false,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.69
+        },
+        {
+          "question": "What is the station director's private telephone number?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.728
+        },
+        {
+          "question": "How much does the station pay in annual property tax?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": true,
+          "expected_abstention": true,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.419
+        },
+        {
+          "question": "What are the ingredient quantities in the canteen soup recipe?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.761
+        },
+        {
+          "question": "What brand of replacement batteries must be purchased?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.986
+        },
+        {
+          "question": "Which company manufactures the laser cutter?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.371
+        },
+        {
+          "question": "What is the exact password of the guest wireless network?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.815
+        },
+        {
+          "question": "How many hotel rooms were booked last year?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": true,
+          "expected_abstention": true,
+          "abstention_correct": 1.0,
+          "latency_ms": 4.038
+        },
+        {
+          "question": "What is the serial number of the camera in the cedar courtyard?",
+          "kind": "unanswerable",
+          "first_relevant_rank": null,
+          "reference_ranks": [],
+          "recall_at_5": null,
+          "recall_at_10": null,
+          "complete_evidence_at_5": null,
+          "reciprocal_rank": null,
+          "reference_text_match": null,
+          "abstained": false,
+          "expected_abstention": true,
+          "abstention_correct": 0.0,
+          "latency_ms": 4.112
+        }
+      ]
+    }
+  ]
+}

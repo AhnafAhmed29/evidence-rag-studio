@@ -1,0 +1,321 @@
+{
+  "created_at": 1792311699.2876573,
+  "dataset": "northstar-engineering-smoke-v1",
+  "dataset_sha256": "79fc3808e221dbc0bf313219aae1107c297534ee723cadb94c7359af279730ea",
+  "config_sha256": "301db47a24675af1d8847b9c161768c09abaf6ce2bf6209f625238bbec34bf95",
+  "git_commit": null,
+  "seed": 0,
+  "database_profile": "isolated-sqlite",
+  "python": "3.14.8",
+  "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "embedding": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "reranker": "cross-encoder",
+  "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2@233902d25c440f23af6f7d6e94d2946bac0bee0a",
+  "threads": {
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2"
+  },
+  "packages": {
+    "sqlalchemy": "2.1.5",
+    "pydantic": "2.13.5",
+    "pypdfium2": "5.14.0",
+    "pillow": "12.3.0"
+  },
+  "provider": "extractive",
+  "note": "Six synthetic engineering cases, not a general RAG quality benchmark. Reference-text match is not human answer correctness. Citation entailment metrics require manual labels and remain unmeasured.",
+  "runs": [
+    {
+      "mode": "lexical",
+      "questions": 6,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "reference_text_match": 1,
+      "p50_ms": 16.1985,
+      "p95_ms": 18.6275,
+      "citation_precision": null,
+      "citation_recall": null,
+      "unsupported_claim_rate": null,
+      "answer_correctness": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0,
+      "records": [
+        {
+          "question": "When does the field station open on weekdays?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 19.16
+        },
+        {
+          "question": "Where is the emergency assembly point?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 16.217
+        },
+        {
+          "question": "What does Cedar version 2.4 introduce?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 16.18
+        },
+        {
+          "question": "What is the maximum report attachment size?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 15.618
+        },
+        {
+          "question": "What is the West region allocation limit from March 1?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 17.03
+        },
+        {
+          "question": "When do temporary research accounts expire?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 14.84
+        }
+      ]
+    },
+    {
+      "mode": "vector",
+      "questions": 6,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "reference_text_match": 1,
+      "p50_ms": 13.652,
+      "p95_ms": 15.874749999999999,
+      "citation_precision": null,
+      "citation_recall": null,
+      "unsupported_claim_rate": null,
+      "answer_correctness": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0,
+      "records": [
+        {
+          "question": "When does the field station open on weekdays?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 16.438
+        },
+        {
+          "question": "Where is the emergency assembly point?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 14.185
+        },
+        {
+          "question": "What does Cedar version 2.4 introduce?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 13.415
+        },
+        {
+          "question": "What is the maximum report attachment size?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 12.748
+        },
+        {
+          "question": "What is the West region allocation limit from March 1?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 13.889
+        },
+        {
+          "question": "When do temporary research accounts expire?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 13.35
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "questions": 6,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "reference_text_match": 1,
+      "p50_ms": 12.937000000000001,
+      "p95_ms": 15.255,
+      "citation_precision": null,
+      "citation_recall": null,
+      "unsupported_claim_rate": null,
+      "answer_correctness": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0,
+      "records": [
+        {
+          "question": "When does the field station open on weekdays?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 12.462
+        },
+        {
+          "question": "Where is the emergency assembly point?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 15.457
+        },
+        {
+          "question": "What does Cedar version 2.4 introduce?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 14.649
+        },
+        {
+          "question": "What is the maximum report attachment size?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 13.21
+        },
+        {
+          "question": "What is the West region allocation limit from March 1?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 12.5
+        },
+        {
+          "question": "When do temporary research accounts expire?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 12.664
+        }
+      ]
+    },
+    {
+      "mode": "hybrid_rerank",
+      "questions": 6,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "reference_text_match": 1,
+      "p50_ms": 66.7605,
+      "p95_ms": 881.9240000000001,
+      "citation_precision": null,
+      "citation_recall": null,
+      "unsupported_claim_rate": null,
+      "answer_correctness": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": 0,
+      "records": [
+        {
+          "question": "When does the field station open on weekdays?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 1147.827
+        },
+        {
+          "question": "Where is the emergency assembly point?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 62.662
+        },
+        {
+          "question": "What does Cedar version 2.4 introduce?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 84.215
+        },
+        {
+          "question": "What is the maximum report attachment size?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 70.859
+        },
+        {
+          "question": "What is the West region allocation limit from March 1?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 60.004
+        },
+        {
+          "question": "When do temporary research accounts expire?",
+          "first_relevant_rank": 1,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "reciprocal_rank": 1.0,
+          "reference_text_match": true,
+          "latency_ms": 62.115
+        }
+      ]
+    }
+  ]
+}
