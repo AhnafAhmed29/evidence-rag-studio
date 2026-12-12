@@ -1,4 +1,4 @@
-FROM node:24.22.3-bookworm-slim AS manifests
+FROM node:26.15.0-bookworm-slim AS manifests
 WORKDIR /app
 COPY package.json package-lock.json ./
 COPY apps/web/package.json apps/web/package.json
@@ -12,7 +12,7 @@ RUN npm run build:web && rm -rf apps/web/.next/cache
 FROM manifests AS runtime-dependencies
 RUN npm ci --omit=dev --ignore-scripts --no-audit --no-fund
 
-FROM node:24.22.3-bookworm-slim
+FROM node:26.15.0-bookworm-slim
 ENV NODE_ENV=production NEXT_TELEMETRY_DISABLED=1
 WORKDIR /app/apps/web
 COPY --from=runtime-dependencies /app/node_modules /app/node_modules
