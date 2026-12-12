@@ -1,0 +1,394 @@
+[
+  {
+    "question": "When does the field station open on weekdays?",
+    "kind": "direct",
+    "references": [
+      {
+        "document": "field-notes.md",
+        "quote": "The Northstar field station opens at 08:30 on weekdays."
+      }
+    ]
+  },
+  {
+    "question": "Where is the emergency assembly point?",
+    "kind": "direct",
+    "references": [
+      {
+        "document": "field-notes.md",
+        "quote": "The emergency assembly point is the cedar courtyard."
+      }
+    ]
+  },
+  {
+    "question": "What does Cedar version 2.4 introduce?",
+    "kind": "direct",
+    "references": [
+      {
+        "document": "release-notes.md",
+        "quote": "Cedar version 2.4 introduces offline report export."
+      }
+    ]
+  },
+  {
+    "question": "What is the maximum report attachment size?",
+    "kind": "direct",
+    "references": [
+      {
+        "document": "release-notes.md",
+        "quote": "The maximum report attachment size is 12 megabytes."
+      }
+    ]
+  },
+  {
+    "question": "What is the West region allocation limit from March 1?",
+    "kind": "direct",
+    "references": [
+      {
+        "document": "resource-policy.md",
+        "quote": "The West region has an allocation limit of 8 units from March 1."
+      }
+    ]
+  },
+  {
+    "question": "When do temporary research accounts expire?",
+    "kind": "direct",
+    "references": [
+      {
+        "document": "resource-policy.md",
+        "quote": "Temporary research accounts expire after thirty days."
+      }
+    ]
+  },
+  {
+    "question": "When can staff badges unlock the north gate?",
+    "kind": "direct",
+    "references": [
+      {
+        "document": "access-control.md",
+        "quote": "Active staff badges unlock the north gate between 06:00 and 22:00."
+      }
+    ]
+  },
+  {
+    "question": "How long are encrypted backups retained?",
+    "kind": "direct",
+    "references": [
+      {
+        "document": "backup-policy.md",
+        "quote": "Encrypted backups are retained for 45 days."
+      }
+    ]
+  },
+  {
+    "question": "What is the hotel reimbursement cap per night?",
+    "kind": "direct",
+    "references": [
+      {
+        "document": "travel-policy.md",
+        "quote": "Hotel reimbursement is capped at 140 dollars per night."
+      }
+    ]
+  },
+  {
+    "question": "At what battery level do field sensors stop transmitting?",
+    "kind": "direct",
+    "references": [
+      {
+        "document": "battery-protocol.md",
+        "quote": "Field sensors stop transmitting when battery charge falls below 15 percent."
+      }
+    ]
+  },
+  {
+    "question": "How long are raw camera recordings kept?",
+    "kind": "direct",
+    "references": [
+      {
+        "document": "data-retention.md",
+        "quote": "Raw camera recordings are deleted after 72 hours."
+      }
+    ]
+  },
+  {
+    "question": "What packing is required for fragile instruments?",
+    "kind": "direct",
+    "references": [
+      {
+        "document": "shipping-guide.md",
+        "quote": "Fragile instruments must travel in foam-lined crates."
+      }
+    ]
+  },
+  {
+    "question": "Where should a person visiting the site obtain a short-term entry pass?",
+    "kind": "paraphrase",
+    "references": [
+      {
+        "document": "access-control.md",
+        "quote": "Visitors must collect a temporary badge from the reception desk."
+      }
+    ]
+  },
+  {
+    "question": "On which recurring day do teams rehearse recovering saved data?",
+    "kind": "paraphrase",
+    "references": [
+      {
+        "document": "backup-policy.md",
+        "quote": "A restore drill is performed on the first Monday of each month."
+      }
+    ]
+  },
+  {
+    "question": "Whose permission is needed before buying a train fare?",
+    "kind": "paraphrase",
+    "references": [
+      {
+        "document": "travel-policy.md",
+        "quote": "Rail tickets require approval from the operations manager before purchase."
+      }
+    ]
+  },
+  {
+    "question": "Where can I find spare power cells for the outdoor measuring devices?",
+    "kind": "paraphrase",
+    "references": [
+      {
+        "document": "battery-protocol.md",
+        "quote": "Replacement batteries are stored in cabinet B7."
+      }
+    ]
+  },
+  {
+    "question": "What documented exception lets surveillance footage stay longer?",
+    "kind": "paraphrase",
+    "references": [
+      {
+        "document": "data-retention.md",
+        "quote": "An approved incident report can extend recording retention to 30 days."
+      }
+    ]
+  },
+  {
+    "question": "During which hours can incoming parcels be received on a working day?",
+    "kind": "paraphrase",
+    "references": [
+      {
+        "document": "shipping-guide.md",
+        "quote": "The receiving dock accepts deliveries from 09:00 to 16:00 on business days."
+      }
+    ]
+  },
+  {
+    "question": "After how long without activity will a visitor lose Wi-Fi connectivity?",
+    "kind": "paraphrase",
+    "references": [
+      {
+        "document": "network-guide.md",
+        "quote": "The guest wireless network disconnects inactive devices after 20 minutes."
+      }
+    ]
+  },
+  {
+    "question": "When during the week is potable water checked?",
+    "kind": "paraphrase",
+    "references": [
+      {
+        "document": "water-safety.md",
+        "quote": "Drinking water samples are tested every Thursday."
+      }
+    ]
+  },
+  {
+    "question": "What is the maximum occupancy of the room used to fabricate parts?",
+    "kind": "paraphrase",
+    "references": [
+      {
+        "document": "workshop-booking.md",
+        "quote": "The fabrication workshop accommodates at most 18 people."
+      }
+    ]
+  },
+  {
+    "question": "Who needs to hear about a dangerous event, and how quickly?",
+    "kind": "paraphrase",
+    "references": [
+      {
+        "document": "incident-procedure.md",
+        "quote": "Safety incidents must be reported to the duty officer within one hour."
+      }
+    ]
+  },
+  {
+    "question": "For how many years are the handwritten record books conserved?",
+    "kind": "paraphrase",
+    "references": [
+      {
+        "document": "archive-policy.md",
+        "quote": "Paper logbooks are preserved for seven years."
+      }
+    ]
+  },
+  {
+    "question": "By what time should someone ask for a meat-free meal?",
+    "kind": "paraphrase",
+    "references": [
+      {
+        "document": "canteen-hours.md",
+        "quote": "Vegetarian meals must be requested before 10:00 on the same day."
+      }
+    ]
+  },
+  {
+    "question": "What are the north gate access hours and the encrypted backup retention period?",
+    "kind": "multi_document",
+    "references": [
+      {
+        "document": "access-control.md",
+        "quote": "Active staff badges unlock the north gate between 06:00 and 22:00."
+      },
+      {
+        "document": "backup-policy.md",
+        "quote": "Encrypted backups are retained for 45 days."
+      }
+    ]
+  },
+  {
+    "question": "What is the hotel nightly reimbursement cap and where are replacement batteries stored?",
+    "kind": "multi_document",
+    "references": [
+      {
+        "document": "travel-policy.md",
+        "quote": "Hotel reimbursement is capped at 140 dollars per night."
+      },
+      {
+        "document": "battery-protocol.md",
+        "quote": "Replacement batteries are stored in cabinet B7."
+      }
+    ]
+  },
+  {
+    "question": "How long are raw camera recordings and paper logbooks normally retained?",
+    "kind": "multi_document",
+    "references": [
+      {
+        "document": "data-retention.md",
+        "quote": "Raw camera recordings are deleted after 72 hours."
+      },
+      {
+        "document": "archive-policy.md",
+        "quote": "Paper logbooks are preserved for seven years."
+      }
+    ]
+  },
+  {
+    "question": "When are deliveries accepted and when does the canteen serve lunch?",
+    "kind": "multi_document",
+    "references": [
+      {
+        "document": "shipping-guide.md",
+        "quote": "The receiving dock accepts deliveries from 09:00 to 16:00 on business days."
+      },
+      {
+        "document": "canteen-hours.md",
+        "quote": "The canteen serves lunch from 11:30 to 13:30."
+      }
+    ]
+  },
+  {
+    "question": "How often are staff wireless credentials renewed and how long may one person reserve the laser cutter?",
+    "kind": "multi_document",
+    "references": [
+      {
+        "document": "network-guide.md",
+        "quote": "Staff wireless credentials must be renewed every 90 days."
+      },
+      {
+        "document": "workshop-booking.md",
+        "quote": "Laser cutter reservations are limited to two hours per person per day."
+      }
+    ]
+  },
+  {
+    "question": "What nitrate reading requires resampling and what is the evacuation alarm?",
+    "kind": "multi_document",
+    "references": [
+      {
+        "document": "water-safety.md",
+        "quote": "A nitrate reading above 10 milligrams per litre requires immediate resampling."
+      },
+      {
+        "document": "incident-procedure.md",
+        "quote": "The evacuation alarm is three repeated short tones."
+      }
+    ]
+  },
+  {
+    "question": "When is the restore drill performed and where may archived logbooks be consulted?",
+    "kind": "multi_document",
+    "references": [
+      {
+        "document": "backup-policy.md",
+        "quote": "A restore drill is performed on the first Monday of each month."
+      },
+      {
+        "document": "archive-policy.md",
+        "quote": "Archived logbooks may be consulted only in the supervised reading room."
+      }
+    ]
+  },
+  {
+    "question": "Where do visitors collect a badge and by when must vegetarian meals be requested?",
+    "kind": "multi_document",
+    "references": [
+      {
+        "document": "access-control.md",
+        "quote": "Visitors must collect a temporary badge from the reception desk."
+      },
+      {
+        "document": "canteen-hours.md",
+        "quote": "Vegetarian meals must be requested before 10:00 on the same day."
+      }
+    ]
+  },
+  {
+    "question": "What is the station director's private telephone number?",
+    "kind": "unanswerable",
+    "references": []
+  },
+  {
+    "question": "How much does the station pay in annual property tax?",
+    "kind": "unanswerable",
+    "references": []
+  },
+  {
+    "question": "What are the ingredient quantities in the canteen soup recipe?",
+    "kind": "unanswerable",
+    "references": []
+  },
+  {
+    "question": "What brand of replacement batteries must be purchased?",
+    "kind": "unanswerable",
+    "references": []
+  },
+  {
+    "question": "Which company manufactures the laser cutter?",
+    "kind": "unanswerable",
+    "references": []
+  },
+  {
+    "question": "What is the exact password of the guest wireless network?",
+    "kind": "unanswerable",
+    "references": []
+  },
+  {
+    "question": "How many hotel rooms were booked last year?",
+    "kind": "unanswerable",
+    "references": []
+  },
+  {
+    "question": "What is the serial number of the camera in the cedar courtyard?",
+    "kind": "unanswerable",
+    "references": []
+  }
+]
