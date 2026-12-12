@@ -1,0 +1,6 @@
+version: 1
+candidate_limit: 40
+rrf_constant: 60
+rerank_limit: 24
+passage_characters: 1000
+overlap_characters: 150
