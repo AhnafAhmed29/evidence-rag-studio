@@ -1,4 +1,4 @@
-FROM python:3.14.10-slim-bookworm
+FROM python:3.15.3-slim-bookworm
 RUN apt-get update && apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-eng libstdc++6 && rm -rf /var/lib/apt/lists/*
 RUN pip install --no-cache-dir uv==0.13.9
 RUN useradd --create-home --uid 10001 studio
