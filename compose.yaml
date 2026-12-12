@@ -1,0 +1,123 @@
+name: evidence-rag-studio-local
+x-runtime: &runtime
+  ERS_DATABASE_URL: postgresql+psycopg://ers_app:${ERS_DB_APP_PASSWORD:?Run configure_docker.py}@postgres:5432/evidence
+  ERS_AUTO_MIGRATE: "false"
+  ERS_STORAGE: local
+  ERS_QUEUE: celery
+  ERS_METRICS_TOKEN: ${ERS_METRICS_TOKEN:?Run configure_docker.py}
+  ERS_REDIS_URL: redis://redis:6379/0
+  ERS_DATA_DIR: /app/data
+  ERS_EMBEDDING: ${ERS_EMBEDDING:-hashing}
+  ERS_EMBEDDING_DIMENSIONS: ${ERS_EMBEDDING_DIMENSIONS:-384}
+  ERS_RERANKER: ${ERS_RERANKER:-overlap}
+  ERS_EMBEDDING_MODEL: ${ERS_EMBEDDING_MODEL:-sentence-transformers/all-MiniLM-L6-v2}
+  ERS_EMBEDDING_REVISION: ${ERS_EMBEDDING_REVISION:-1110a243fdf4706b3f48f1d95db1a4f5529b4d41}
+  ERS_RERANKER_MODEL: ${ERS_RERANKER_MODEL:-cross-encoder/ms-marco-MiniLM-L-6-v2}
+  ERS_RERANKER_REVISION: ${ERS_RERANKER_REVISION:-233902d25c440f23af6f7d6e94d2946bac0bee0a}
+  ERS_ALLOWED_ORIGINS: http://localhost:3000,http://127.0.0.1:3000
+x-runtime-volumes: &runtime-volumes
+  - document_data:/app/data
+  - model_cache:/home/studio/.cache
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.2-pg17-bookworm
+    environment:
+      POSTGRES_USER: ers_admin
+      POSTGRES_PASSWORD: ${ERS_DB_ADMIN_PASSWORD:?Run configure_docker.py}
+      POSTGRES_DB: evidence
+      ERS_DB_APP_PASSWORD: ${ERS_DB_APP_PASSWORD:?Run configure_docker.py}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./infra/postgres/init-runtime-role.sh:/docker-entrypoint-initdb.d/010-runtime-role.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ers_admin -d evidence"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  redis:
+    image: redis:8.2.12-bookworm
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes: [redis_data:/data]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  migrate:
+    build: &backend_build
+      context: .
+      dockerfile: infra/backend.Dockerfile
+      args:
+        SEMANTIC: ${ERS_INSTALL_SEMANTIC:-false}
+    image: evidence-rag-backend:local
+    command: ["uv", "run", "--no-sync", "alembic", "upgrade", "head"]
+    environment:
+      ERS_DATABASE_URL: postgresql+psycopg://ers_admin:${ERS_DB_ADMIN_PASSWORD}@postgres:5432/evidence
+    depends_on:
+      postgres: {condition: service_healthy}
+  api:
+    image: evidence-rag-backend:local
+    build: *backend_build
+    environment:
+      <<: *runtime
+      ERS_PROXY_SECRET: ${ERS_PROXY_SECRET:?Run configure_docker.py}
+      ERS_GROQ_API_KEY: ${ERS_GROQ_API_KEY:-}
+      ERS_GROQ_MODEL: ${ERS_GROQ_MODEL:-}
+      ERS_GEMINI_API_KEY: ${ERS_GEMINI_API_KEY:-}
+      ERS_GEMINI_MODEL: ${ERS_GEMINI_MODEL:-}
+      ERS_GEMINI_MAX_OUTPUT_TOKENS: ${ERS_GEMINI_MAX_OUTPUT_TOKENS:-4096}
+      ERS_OPENAI_API_KEY: ${ERS_OPENAI_API_KEY:-}
+      ERS_OPENAI_MODEL: ${ERS_OPENAI_MODEL:-}
+      ERS_ANTHROPIC_API_KEY: ${ERS_ANTHROPIC_API_KEY:-}
+      ERS_ANTHROPIC_MODEL: ${ERS_ANTHROPIC_MODEL:-}
+      ERS_OLLAMA_URL: ${ERS_OLLAMA_URL:-http://host.docker.internal:11434}
+      ERS_OLLAMA_MODEL: ${ERS_OLLAMA_MODEL:-}
+    ports: ["127.0.0.1:8000:8000"]
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes: *runtime-volumes
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health/ready')"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+  worker:
+    image: evidence-rag-backend:local
+    command: ["uv", "run", "--no-sync", "celery", "-A", "app.worker:celery_app", "worker", "--loglevel=WARNING", "--concurrency=2"]
+    environment: *runtime
+    volumes: *runtime-volumes
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    depends_on:
+      api: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "uv", "run", "--no-sync", "celery", "-A", "app.worker:celery_app", "inspect", "ping", "--timeout=5"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+  web:
+    build:
+      context: .
+      dockerfile: infra/web.Dockerfile
+    environment:
+      BACKEND_INTERNAL_URL: http://api:8000
+      ERS_PROXY_SECRET: ${ERS_PROXY_SECRET:?Run configure_docker.py}
+    ports: ["127.0.0.1:3000:3000"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    depends_on:
+      api: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/health').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+volumes:
+  postgres_data:
+  redis_data:
+  document_data:
+  model_cache:

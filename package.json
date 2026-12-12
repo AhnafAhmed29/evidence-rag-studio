@@ -1,0 +1,33 @@
+{
+  "name": "evidence-rag-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local research workspace for document search, cited answers, and source inspection.",
+  "workspaces": [
+    "apps/web"
+  ],
+  "engines": {
+    "node": ">=24.0.0 <25",
+    "npm": ">=11.0.0 <12"
+  },
+  "packageManager": "npm@11.21.2",
+  "scripts": {
+    "build:web": "npm run build --workspace @evidence-rag-studio/web",
+    "dev:web": "npm run dev --workspace @evidence-rag-studio/web",
+    "lint:web": "npm run lint --workspace @evidence-rag-studio/web",
+    "test:web": "npm run test --workspace @evidence-rag-studio/web",
+    "typecheck:web": "npm run typecheck --workspace @evidence-rag-studio/web",
+    "format:web": "npm run format --workspace @evidence-rag-studio/web",
+    "format:check": "npm run format:check --workspace @evidence-rag-studio/web",
+    "test:e2e": "playwright test",
+    "typecheck:e2e": "tsc -p tsconfig.e2e.json"
+  },
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@playwright/test": "1.64.1"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.1",
+    "minimatch": "11.0.10"
+  }
+}

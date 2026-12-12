@@ -1,0 +1,65 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# JavaScript
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Python
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Private or generated application data
+uploads/
+data/
+storage/
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+
+# Model files and caches
+.cache/
+models/
+model_cache/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Local evaluation output
+evals/results/local/
+
+# Sites/local preview state
+.sites-runtime/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Browser regression artifacts
+playwright-report/
+test-results/
