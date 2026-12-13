@@ -1,0 +1,98 @@
+[project]
+name = "evidence-rag-studio-backend"
+version = "1.0.0"
+description = "FastAPI service for Evidence RAG Studio"
+readme = "README.md"
+requires-python = ">=3.12,<3.15"
+license = "Apache-2.0"
+dependencies = [
+    "fastapi==0.141.1",
+    "pydantic==2.13.5",
+    "pydantic-settings==2.15.0",
+    "uvicorn[standard]==0.52.4",
+    "sqlalchemy>=2.0.40,<3",
+    "alembic>=1.16,<2",
+    "python-multipart>=0.0.20,<1",
+    "pypdfium2>=5.0,<6",
+    "pillow>=13.0.0,<14",
+    "pytesseract>=0.3.13,<1",
+    "beautifulsoup4>=4.13,<5",
+    "httpx[socks]==0.28.1",
+    "pgvector>=0.4,<1",
+    "psycopg[binary]>=3.2,<4",
+    "celery[redis]>=5.5,<6",
+    "boto3>=1.40,<2",
+    "pyyaml>=6,<7",
+]
+
+[project.optional-dependencies]
+semantic = ["sentence-transformers>=5,<6", "torch>=2.9,<3"]
+
+[dependency-groups]
+dev = [
+    "httpx==0.28.1",
+    "mypy==2.3.1",
+    "pytest==9.1.1",
+    "pytest-cov==7.1.0",
+    "ruff==0.16.6",
+]
+
+[tool.uv]
+package = false
+# Security floors for transitive packages, including those only used by the semantic extra.
+constraint-dependencies = [
+    "certifi>=2026.10.18",
+    "soupsieve>=4.0.0",
+    "filelock>=4.3.0",
+    "setuptools>=84.1.0",
+]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform != 'darwin'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.pytest.ini_options]
+addopts = [
+    "--strict-config",
+    "--strict-markers",
+    "--cov=app",
+    "--cov-report=term-missing",
+    "--cov-fail-under=80",
+]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.coverage.run]
+branch = true
+
+[tool.coverage.report]
+exclude_also = [
+    "if TYPE_CHECKING:",
+]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unreachable = true
+pretty = true
+show_error_codes = true
+
+[[tool.mypy.overrides]]
+module = ["pypdfium2.*", "pytesseract.*", "boto3.*", "botocore.*", "celery.*", "redis.*", "pgvector.*", "sentence_transformers.*", "yaml.*", "PIL.*"]
+ignore_missing_imports = true
+follow_imports = "skip"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "RUF", "SIM", "UP"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
